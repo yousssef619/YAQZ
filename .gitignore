@@ -1,0 +1,9 @@
+node_modules
+dist
+standalone
+.env.local
+*.log
+
+standalone.html
+test-results/
+fail.png

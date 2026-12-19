@@ -1,0 +1,69 @@
+.userFilters {
+  display: grid;
+  grid-template-columns: minmax(0, 1fr) minmax(240px, 305px) 158px;
+  gap: 16px;
+}
+.usersHeading {
+  padding: 20px 24px;
+}
+.userTable td:nth-child(-n + 2) {
+  white-space: normal;
+  overflow-wrap: anywhere;
+}
+.userName small {
+  display: block;
+}
+.userName .avatar {
+  width: 38px;
+  height: 38px;
+  font-size: 14px;
+}
+.userTable .muted.tableActions {
+  gap: 6px;
+}
+.userDialog {
+  margin: auto;
+  color: var(--ink);
+  width: min(440px, calc(100% - 32px));
+  overflow-wrap: anywhere;
+}
+.userDialog::backdrop {
+  background: #171d2770;
+}
+.userDialog p {
+  margin-top: 8px;
+}
+.userDialog .formEnd {
+  flex-wrap: wrap;
+}
+@media (min-width: 761px) and (max-width: 1230px) {
+  .userTable :is(td, th) {
+    padding-inline: 12px;
+  }
+  .userTable td:first-child {
+    max-width: 245px;
+  }
+  .userTable td:nth-child(2) {
+    max-width: 190px;
+  }
+}
+@media (max-width: 760px) {
+  .userFilters {
+    grid-template-columns: minmax(0, 1fr);
+    gap: 10px;
+  }
+  .usersHeading {
+    padding: 16px;
+    gap: 4px;
+  }
+  .userName .avatar {
+    display: none;
+  }
+  .userName {
+    min-width: 0;
+  }
+  .userTable .muted.tableActions {
+    white-space: normal;
+    justify-content: flex-end;
+  }
+}

@@ -1,0 +1,213 @@
+{
+  "hero": [
+    "Awareness — Intelligence — Safety",
+    "Making Every Journey Safer",
+    "YAQZ uses intelligent monitoring technology to help detect unsafe driving behaviors, deliver timely safety alerts, and support safer passenger transportation.",
+    "Get Started",
+    "Discover YAQZ",
+    "Have an access code? Activate Company Account"
+  ],
+  "intro": [
+    "Passenger transportation companies often face delayed visibility into unsafe driving behaviors—relying on post-trip complaints rather than timely onboard awareness.",
+    "YAQZ pairs onboard camera units and computer-vision analysis with immediate audio-visual driver alerts and structured incident records, giving authorized company personnel clear visibility to act before risks escalate."
+  ],
+  "whyIntro": [
+    "Why YAQZ?",
+    "Purpose-built for passenger bus operations, uniting onboard alerting with organized management oversight."
+  ],
+  "why": [
+    [
+      "Intelligent Driver Monitoring",
+      "Analyzes onboard camera input to help identify drowsiness, phone usage, distraction, and hands off the steering wheel."
+    ],
+    [
+      "Early Safety Alerts",
+      "Delivers immediate audio and visual warnings directly through the onboard alerting device inside the bus cabin."
+    ],
+    [
+      "Incident Records and Insights",
+      "Maintains structured incident logs and safety reports linked to drivers, buses, and available trip records."
+    ],
+    [
+      "Safer Transportation",
+      "Supports company managers and operations teams with clear, role-based visibility to guide safety follow-up."
+    ]
+  ],
+  "steps": [
+    [
+      "Step 1",
+      "Camera Capture",
+      "Onboard camera captures driver behavior inside the bus."
+    ],
+    [
+      "Step 2",
+      "System Analysis",
+      "The system analyzes available visual and sensor output."
+    ],
+    [
+      "Step 3",
+      "Behavior Detection",
+      "Unsafe driving behavior is detected by computer vision."
+    ],
+    [
+      "Step 4",
+      "Driver Alert",
+      "An audio/visual safety alert is delivered to the driver."
+    ],
+    [
+      "Step 5",
+      "Company Review",
+      "Authorized company personnel review available incident records."
+    ]
+  ],
+  "about": [
+    "Our Story",
+    "YAQZ is a graduation project created by students at Faculty of Computers and Information, Minia University. Driven by innovation, we explore how Artificial Intelligence and Computer Vision can improve transportation safety and raise awareness of unsafe driving behaviors through technology.",
+    "Why We Built YAQZ",
+    "Drowsiness, mobile phone distraction, and taking hands off the steering wheel can escalate quickly on long passenger routes. YAQZ supports drivers in the cabin with immediate alerts while giving management organized records for constructive follow-up."
+  ],
+  "mission": [
+    [
+      "Our Mission",
+      "[Editable Placeholder] To equip passenger transportation companies with dependable driver behavior monitoring, timely onboard safety alerts, and clear incident reporting."
+    ],
+    [
+      "Our Vision",
+      "[Editable Placeholder] Safer daily journeys for passengers and drivers through practical, transparent transportation safety technology."
+    ]
+  ],
+  "values": [
+    [
+      "Awareness",
+      "Helping drivers recognize unsafe habits in the moment through clear cabin alerts."
+    ],
+    [
+      "Intelligence",
+      "Turning onboard computer vision into structured, actionable safety records."
+    ],
+    [
+      "Safety",
+      "Prioritizing passenger and driver well-being with strict company data privacy."
+    ]
+  ],
+  "stages": [
+    [
+      "01 · Camera Input",
+      "Cabin Capture",
+      "Onboard camera units capture driver posture and gaze."
+    ],
+    [
+      "02 · AI Processing",
+      "Vision Analysis",
+      "Computer vision evaluates available frames and optional sensor data."
+    ],
+    [
+      "03 · Detection",
+      "Unsafe Behavior",
+      "Identifies drowsiness, phone usage, distraction, or hands off wheel."
+    ],
+    [
+      "04 · Driver Alert",
+      "Onboard Warning",
+      "Audible and/or visual warning triggers on the onboard alerting device."
+    ],
+    [
+      "05 · Portal Record",
+      "Authorized Review",
+      "Incident information becomes available to authorized company personnel."
+    ]
+  ],
+  "how": [
+    "System Architecture & Flow",
+    "How YAQZ Works Inside Every Bus",
+    "Drivers never need to open a web portal while driving. All detection and alerting happen onboard, while authorized company personnel review incident records securely in the portal."
+  ],
+  "stageOne": [
+    "Stage 1 of 5 — Camera Input",
+    "Onboard Camera Captures Driver Behavior",
+    "A compact camera unit mounted inside the bus cabin monitors the driver area during trips, supporting low-light and varying road conditions where hardware permits."
+  ],
+  "featureIntro": [
+    "Platform Capabilities",
+    "Features Built for Fleet Safety",
+    "Practical capabilities designed to help transportation companies monitor driver behavior, alert drivers in real time, and organize safety records."
+  ],
+  "features": [
+    [
+      "Driver Behavior Detection",
+      "Uses onboard camera input to help detect drowsiness, mobile phone usage, distraction, and hands off the steering wheel."
+    ],
+    [
+      "Audio-Visual Safety Alerts",
+      "Provides timely audible and/or visual warnings inside the bus cabin via the onboard alerting device."
+    ],
+    [
+      "Incident Recording",
+      "Logs detected safety events with timestamp, driver, bus, and available detection evidence for authorized review."
+    ],
+    [
+      "Driver Safety Information",
+      "Associates recorded safety incidents with individual driver profiles to support constructive oversight."
+    ],
+    [
+      "Safety Reports",
+      "Generates structured summaries and charts filtered by date range, driver, and behavior type."
+    ],
+    [
+      "Driver Record Management",
+      "Allows Company IT Administrators to add, update, activate, and deactivate driver records while preserving history."
+    ],
+    [
+      "Trip-Related Safety Information",
+      "Links available trip records with associated safety incidents in chronological order where timestamps exist."
+    ],
+    [
+      "Hardware Monitoring (Where Applicable)",
+      "Supports maintenance personnel in tracking onboard camera, alert device, and optional sensor unit status."
+    ]
+  ],
+  "contact": [
+    "Company Onboarding Inquiry",
+    "Contact the YAQZ Team",
+    "Interested in deploying YAQZ across your passenger buses? Reach our administration team directly via WhatsApp to discuss scope and receive a company access code.",
+    "WhatsApp Administration Desk",
+    "Primary channel for new company access",
+    "Prefilled message: \"Hello YAQZ Team, we are interested in learning more about the YAQZ transportation safety system and discussing access for our company.\"",
+    "Message Us on WhatsApp",
+    "contact@yaqz-placeholder.com",
+    "[Minia]"
+  ],
+  "faq": [
+    "Frequently Asked Questions",
+    "Common Questions About YAQZ",
+    "What is YAQZ?",
+    "YAQZ is an intelligent driver safety monitoring system designed for passenger transportation buses. It helps detect unsafe driving behaviors, delivers onboard safety alerts to drivers, and organizes incident records for authorized company management.",
+    "How does YAQZ detect unsafe driving behaviors?",
+    "What types of unsafe behavior can the system detect?",
+    "How are drivers alerted?",
+    "How can a transportation company join and receive access?",
+    "Who can access company information and review incidents?"
+  ],
+  "privacy": [
+    "Legal Document (Placeholder)",
+    "Privacy Policy",
+    "Last Updated: [Placeholder Date — Pending Approved Legal Text]",
+    "1. Scope and Purpose",
+    "[Placeholder Legal Content] This Privacy Policy describes how YAQZ handles information collected in connection with transportation safety monitoring, company portal accounts, and driver incident records.",
+    "2. Company Data Isolation",
+    "[Placeholder Legal Content] Each participating transportation company has access strictly to its own authorized driver records, incident logs, and safety reports.",
+    "3. Video & Incident Evidence Handling",
+    "[Placeholder Legal Content] Onboard camera recordings and incident records are subject to applicable privacy and data protection requirements and retention schedules defined in the approved legal policy."
+  ],
+  "terms": [
+    "Legal Document (Placeholder)",
+    "Terms and Conditions",
+    "Last Updated: [Placeholder Date — Pending Approved Legal Text]",
+    "1. Authorized Company Access",
+    "[Placeholder Legal Content] Access to the YAQZ Company Portal is granted exclusively to transportation companies that have completed onboarding and account activation via an authorized access code.",
+    "2. System Limitations & Safety Responsibility",
+    "[Placeholder Legal Content] YAQZ provides driver behavior detection and safety alerting as a supportive safety aid. It does not replace responsible driving, traffic laws, or company operational supervision.",
+    "3. Role-Based Responsibilities",
+    "[Placeholder Legal Content] Company personnel must safeguard their credentials and use safety records strictly for authorized operational and managerial purposes."
+  ]
+}
